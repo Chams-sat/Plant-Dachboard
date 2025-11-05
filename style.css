@@ -1,0 +1,56 @@
+body {
+  font-family: "Space Grotesk", "Noto Sans", sans-serif;
+}
+
+.material-icons-outlined {
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  display: inline-block;
+  line-height: 1;
+  text-transform: none;
+  letter-spacing: normal;
+  word-wrap: normal;
+  white-space: nowrap;
+  direction: ltr;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  -moz-osx-font-smoothing: grayscale;
+  font-feature-settings: "liga";
+}
+
+#user-avatar {
+  background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCW0TxJXX40FmN5mvFvQpkJDfZ42nh7JUcotfKEPJndBzxJe5qT9y_dFwgvq7X9rtZkZcpa0fjRR9pWvkvtGkKzYz1l93gTQTFXC-ZFHHQK-v8fgB9wgw4CI11_VIgwgcyha2X9VRhGc4UCVd6Bu_u_Rcy8QLCl2d8twJGagUnDiprXcJFQwQd7bdrXMZ1agPd-N0qYUo6j2jdVfmkBwmkFl2k7xEJxXF2TCoVpD5Zbk_LJ_0t78uVXlbeAH6x0CYFRcz7S_ZpgtMa9");
+}
+
+.plant-image {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+#plant-card-1 {
+  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAVu_dVZcy2_o8A3wQGnYtWggbBaotN8aQlknpxuR_anhV6TBh9nlt63JVvFyOzhDJyMbyw_RZqZcryfDwt6EiHYm1mM6V4KJN6UJcDstc238JVJAAbhvk_G7IzbLQlOhgglSxBIbKGXRREBN1pPmOTHjrNIl_ZI50E_NttvKkdY3trTt6l6hhTU2qc9WLd109rePwVt3Vu2dMLi8CsNzgbjtnAgnv9uJjdT-atZmcEQ4qvkCWkOdSJQlJOprvUDDDcTMsqrpYEgzHD');
+}
+
+#plant-card-2 {
+  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCeS-pfTOMRm2Wd0Tmkzg75-lX5inHOOcwZ79mWgj7biQR-Mk661RjzL0O6RJ4WBROiNhvgDPWIWFRUAIrSQSaKjffuNIzip694TU1TI5XvMyehEMjRpnkrlfIDubNM2uyf9Bff6D7Lgj8u4Ov6-rBmc1xmKxFLaSHb5p_Q_AsuYoe5ZtAKpmHIy5lE7Szv2e4H4pn4Y31VxfP0ed_sOusECZtl7V4l3u9TWsB91oLy9Z9CkQIQX3a-c-66oJkEZh7k197uLhFamL6x');
+}
+
+#plant-card-3 {
+  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDGGCfYYHn_Hobkws70trtQySERJwQ4hl8L08Royu8mTg6CZBDRNVYoR9zucaeLrnbAu1-7cB4tb_1r8PHgl2fI43pkyt5gC2uD926D0hGs17nSU0iuMzA9HMyaQM1qv2MsucNdQycKrZ0FJrhrVXWWnm5iC6-SUDnIHf0LD8v5Ee_WDfC196behm3-VmaVrpWbVcSINiTqQTTdUPTZ3m69RfovZLc9gnbhEuTY5HWubJaQPq2AZTMag8I2eKV0CzTwTHyboUCrm9YA');
+}
+
+/* Add a subtle zoom effect on hover for plant cards */
+.group:hover .plant-image {
+  transform: scale(1.05);
+}
+
+.plant-image {
+  transition: transform 0.3s ease-in-out;
+}
+
+/* Ensure icons in the dark mode switch don't shrink */
+#dark-mode-toggle span {
+  flex-shrink: 0;
+}
